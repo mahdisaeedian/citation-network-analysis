@@ -1,0 +1,15 @@
+FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Author, A
+   Author, B
+TI An example article about platform ecosystems
+SO EXAMPLE JOURNAL OF MANAGEMENT
+DE platform ecosystems; complementors; network effects
+ID TWO-SIDED MARKETS; COMPETITION
+AB This is an illustrative record. The script reads keywords (DE and ID fields), titles, years and citation counts from files exported in this format.
+PY 2021
+TC 42
+ER
+
+EF

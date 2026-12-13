@@ -1,0 +1,19 @@
+# inputs and outputs stay on your machine
+data/*
+!data/README.md
+output/*
+!output/README.md
+# secrets and local state
+.env
+config.yaml
+chrome_profile/
+*.sqlite
+*.db
+*.log
+# Python and OS clutter
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.DS_Store
