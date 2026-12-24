@@ -1,5 +1,7 @@
 # Citation keyword network analysis
 
+**Author:** [Mahdi Saeedian](https://github.com/mahdisaeedian)
+
 A bibliometric tool for mapping a research field from Web of Science exports. It reads the records, extracts and cleans author and indexed keywords, builds a keyword co-occurrence network, finds clusters, and draws static and interactive network maps along with keyword trends over time.
 
 ## What is in this repository
